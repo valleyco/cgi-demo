@@ -1,0 +1,11 @@
+services:
+  apache:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cgi-apache-server
+    ports:
+      - "8080:80"
+    volumes:
+      - ./cgi-bin:/usr/lib/cgi-bin
+    restart: unless-stopped

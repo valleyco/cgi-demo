@@ -1,0 +1,20 @@
+#!/bin/bash
+
+# Simple Hello World CGI script
+echo "Content-Type: text/html"
+echo ""
+echo "<!DOCTYPE html>"
+echo "<html><head><title>CGI Hello World - Bash</title></head>"
+echo "<body>"
+echo "<h1>Hello World from Bash CGI!</h1>"
+echo "<h2>Script Information</h2>"
+echo "<ul>"
+echo "<li><strong>Script Name:</strong> $0</li>"
+echo "<li><strong>Request Method:</strong> ${REQUEST_METHOD:-N/A}</li>"
+echo "<li><strong>Server Name:</strong> ${SERVER_NAME:-N/A}</li>"
+echo "<li><strong>Server Port:</strong> ${SERVER_PORT:-N/A}</li>"
+echo "<li><strong>Current Time:</strong> $(date)</li>"
+echo "<li><strong>User Agent:</strong> ${HTTP_USER_AGENT:-N/A}</li>"
+echo "</ul>"
+echo "<p><a href='/cgi-bin/form.sh'>Try the form handler</a></p>"
+echo "</body></html>"
